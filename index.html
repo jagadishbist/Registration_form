@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<form>
+
+    <h2>Registration Form</h2>
+
+    <fieldset>
+        <legend>Login</legend>
+
+        Username*<br>
+        <input type="text" required><br>
+
+        Password*<br>
+        <input type="password" required>
+    </fieldset>
+
+    <fieldset>
+        <legend>Gender*</legend>
+
+        <input type="radio" name="gender" required> Male
+        <input type="radio" name="gender"> Female
+    </fieldset>
+
+    <fieldset>
+        <legend>Programming Skill</legend>
+
+        <input type="checkbox"> Java
+        <input type="checkbox" checked> C++
+        <input type="checkbox"> C#
+    </fieldset>
+
+    <fieldset>
+        <legend>Fruit</legend>
+
+        Choose a fruit:
+
+        <select>
+            <option>Apple</option>
+            <option selected>Banana</option>
+            <option>Orange</option>
+            <option>Mango</option>
+        </select>
+    </fieldset>
+
+    <textarea rows="6" cols="40"
+    placeholder="Enter your comment here"></textarea>
+
+    <div class="buttons">
+        <input type="submit" value="SEND">
+        <input type="reset" value="RESET">
+    </div>
+
+</form>
+
+</body>
+</html>
